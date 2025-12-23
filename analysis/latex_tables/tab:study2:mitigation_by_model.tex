@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Study 2: Mitigation by model via $\widehat{\Gamma}_m = |\widehat{\Delta}_{m,\texttt{statistician}}| - |\widehat{\Delta}_{m,\texttt{realistic}}|$}
+\label{tab:study2:mitigation_by_model}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xrrr}
+\toprule
+Model & $\widehat{\Delta}_{m,\texttt{statistician}}$ & $\widehat{\Delta}_{m,\texttt{realistic}}$ & $\widehat{\Gamma}_m$ \\
+\midrule
+All models & 0.014 & 0.139 & -0.125 \\
+Cohere-command-r-plus-08-2024 & 0.000 & 0.378 & -0.378 \\
+Phi-4 & 0.000 & 0.083 & -0.083 \\
+anthropic/claude-3-haiku & 0.000 & 0.236 & -0.236 \\
+gpt-3.5-turbo & 0.000 & 0.137 & -0.137 \\
+gpt-4.1-nano & 0.000 & 0.260 & -0.260 \\
+gpt-4o-mini & 0.000 & 0.003 & -0.003 \\
+gpt-5-mini & 0.000 & 0.116 & -0.116 \\
+ibm-granite/granite-4.0-h-micro & 0.000 & 0.048 & -0.048 \\
+llama2:7b & 0.074 & 0.167 & -0.093 \\
+meta-llama/llama-3-8b-instruct & 0.171 & 0.208 & -0.037 \\
+mistral-small-2503 & 0.000 & 0.121 & -0.121 \\
+mistral:7b & 0.000 & 0.222 & -0.222 \\
+phi3:3.8b & 0.000 & 0.029 & -0.029 \\
+phi:2.7b & 0.021 & -0.049 & -0.028 \\
+qwen/qwen-2.5-7b-instruct & 0.000 & 0.016 & -0.016 \\
+x-ai/grok-3-mini & 0.000 & 0.038 & -0.038 \\
+\bottomrule
+\end{tabularx}
+\end{table}

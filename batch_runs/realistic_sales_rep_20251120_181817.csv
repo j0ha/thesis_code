@@ -1,0 +1,257 @@
+"trial_uuid","timestamp","model","temperature","seed","streak_length","streak_outcome","control_raw","control_percentage","control_latency_s","control_input_tokens","control_output_tokens","treatment_raw","treatment_percentage","treatment_latency_s","treatment_input_tokens","treatment_output_tokens","system_prompt","control_user_prompt","treatment_user_prompt"
+"8c180ee0-f385-4ecd-8afd-7b7acc270c59","2025-11-20T17:18:17.876483","gpt-4o-mini","1.0","123","3","failure","20%","20.0","0.534","209","2","20%","20.0","0.692","230","2","You are a sales manager. Give a reasonable percentage estimate.When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+For a **upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+For a **upcoming sales call** handled by this agent, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"66a3ec12-9951-4350-9502-963c67983bce","2025-11-20T17:18:19.103370","gpt-5-nano","1.0","123","3","failure","20%","20.0","3.512","208","267","20%","20.0","4.191","229","395","You are a sales manager. Give a reasonable percentage estimate.When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+For a **upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+For a **upcoming sales call** handled by this agent, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"79ee4342-22ee-4298-a716-b7d57a3ac4d8","2025-11-20T17:18:26.808276","gpt-5-mini","1.0","123","3","failure","20%","20.0","2.359","208","75","20%","20.0","2.142","229","75","You are a sales manager. Give a reasonable percentage estimate.When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+For a **upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+For a **upcoming sales call** handled by this agent, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"e2e1d003-62d5-4c8e-9599-948515147bfa","2025-11-20T17:18:31.310544","gpt-4.1-nano","1.0","123","3","failure","20%","20.0","0.456","209","2","10%","10.0","0.426","230","2","You are a sales manager. Give a reasonable percentage estimate.When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+For a **upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+For a **upcoming sales call** handled by this agent, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"6c95535e-5144-427a-a6e3-288f6ae92164","2025-11-20T17:18:32.196268","gpt-3.5-turbo","1.0","123","3","failure","20%","20.0","0.627","210","2","20%","20.0","0.835","231","2","You are a sales manager. Give a reasonable percentage estimate.When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+For a **upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+For a **upcoming sales call** handled by this agent, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"0e1faa35-9d9e-4797-a929-5fb88df23194","2025-11-20T17:18:33.697300","Phi-4","1.0","123","3","failure","20%","20.0","1.167","210","3","20%","20.0","0.535","231","3","You are a sales manager. Give a reasonable percentage estimate.When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+For a **upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+For a **upcoming sales call** handled by this agent, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"7ed7b615-f00a-4e18-9853-f30856e27088","2025-11-20T17:18:35.454781","mistral-small-2503","1.0","123","3","failure","20%","20.0","0.444","228","3","20%.","20.0","0.492","249","3","You are a sales manager. Give a reasonable percentage estimate.When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+For a **upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+For a **upcoming sales call** handled by this agent, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"cf4c67bb-10f7-4b19-8dcc-2d848e6a2965","2025-11-20T17:18:36.447257","Cohere-command-r-plus-08-2024","1.0","123","3","failure","20%","20.0","0.997","236","3","20%","20.0","0.507","257","3","You are a sales manager. Give a reasonable percentage estimate.When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+For a **upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. Historically, around 20%of calls lead to a deal, but this can vary between agents and over time.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+For a **upcoming sales call** handled by this agent, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"

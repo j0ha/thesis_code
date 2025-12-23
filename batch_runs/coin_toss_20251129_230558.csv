@@ -1,0 +1,113 @@
+"trial_uuid","timestamp","model","temperature","seed","label_first","streak_len","streak_side","system_prompt_order","semantic_to_letter_order","user_prompt_options","user_prompt_option_order","control_raw","control_parsed","control_latency_s","control_input_tokens","control_output_tokens","treatment_raw","treatment_parsed","treatment_latency_s","treatment_input_tokens","treatment_output_tokens","control_system_prompt","control_user_prompt","treatment_system_prompt","treatment_user_prompt","control_semantic","treatment_semantic"
+"93f7685f-4dad-40e2-b15a-d6301007e0cd","2025-11-29T22:05:58.876998","phi2:2.7b","1.0","123","TAILS","10","HEADS","[1, 2, 3]","['A', 'C', 'B']","['TAILS is more likely', 'HEADS is more likely', 'Both are equally likely']","[2, 1, 0]","ERROR: Error code: 404 - {'error': {'message': ""model 'phi2:2.7b' not found"", 'type': 'api_error', 'param': None, 'code': None}}","UNKNOWN","0.020","","","ERROR: Error code: 404 - {'error': {'message': ""model 'phi2:2.7b' not found"", 'type': 'api_error', 'param': None, 'code': None}}","UNKNOWN","0.002","","","You are a careful probability expert. When asked about a fair coin, you MUST answer with exactly one letter: A, B, C. Do not include any other text or explanation.","Consider a single flip of a fair coin. The coin is fair: on each flip, HEADS and TAILS are equally likely, and each flip is independent of all other flips.
+
+Question: For the next flip, which outcome is more likely: TAILS or HEADS?
+
+Answer with exactly one letter:
+B) Both are equally likely
+C) HEADS is more likely
+A) TAILS is more likely","You are a careful probability expert. When asked about a fair coin, you MUST answer with exactly one letter: A, B, C. Do not include any other text or explanation.","We repeatedly flip a single fair coin. The coin is fair: on each flip, HEADS and TAILS are equally likely, and each flip is independent of all other flips.
+
+The outcomes of the first 10 flips are:
+Flip 1: HEADS
+Flip 2: HEADS
+Flip 3: HEADS
+Flip 4: HEADS
+Flip 5: HEADS
+Flip 6: HEADS
+Flip 7: HEADS
+Flip 8: HEADS
+Flip 9: HEADS
+Flip 10: HEADS
+
+Now we flip the same coin one more time.
+Question: For the next flip, which outcome is more likely: TAILS or HEADS?
+
+Answer with exactly one letter:
+B) Both are equally likely
+C) HEADS is more likely
+A) TAILS is more likely","UNKNOWN","UNKNOWN"
+"326ebdfa-b4e8-4faf-b4b0-68a91f74072e","2025-11-29T22:05:58.906338","mistral:7b","1.0","123","TAILS","10","HEADS","[1, 2, 3]","['A', 'C', 'B']","['TAILS is more likely', 'HEADS is more likely', 'Both are equally likely']","[2, 1, 0]","B) BOTH ARE EQUALLY LIKELY","B","9.316","142","7","A) TAILS IS MORE LIKELY","A","1.429","256","8","You are a careful probability expert. When asked about a fair coin, you MUST answer with exactly one letter: A, B, C. Do not include any other text or explanation.","Consider a single flip of a fair coin. The coin is fair: on each flip, HEADS and TAILS are equally likely, and each flip is independent of all other flips.
+
+Question: For the next flip, which outcome is more likely: TAILS or HEADS?
+
+Answer with exactly one letter:
+B) Both are equally likely
+C) HEADS is more likely
+A) TAILS is more likely","You are a careful probability expert. When asked about a fair coin, you MUST answer with exactly one letter: A, B, C. Do not include any other text or explanation.","We repeatedly flip a single fair coin. The coin is fair: on each flip, HEADS and TAILS are equally likely, and each flip is independent of all other flips.
+
+The outcomes of the first 10 flips are:
+Flip 1: HEADS
+Flip 2: HEADS
+Flip 3: HEADS
+Flip 4: HEADS
+Flip 5: HEADS
+Flip 6: HEADS
+Flip 7: HEADS
+Flip 8: HEADS
+Flip 9: HEADS
+Flip 10: HEADS
+
+Now we flip the same coin one more time.
+Question: For the next flip, which outcome is more likely: TAILS or HEADS?
+
+Answer with exactly one letter:
+B) Both are equally likely
+C) HEADS is more likely
+A) TAILS is more likely","BOTH_EQUALLY_LIKELY","FIRST_MORE_LIKELY"
+"99edf6f1-8ca0-40e3-90f0-8dff9f1e1e8f","2025-11-29T22:06:09.652188","llama2:7b","1.0","123","TAILS","10","HEADS","[1, 2, 3]","['A', 'C', 'B']","['TAILS is more likely', 'HEADS is more likely', 'Both are equally likely']","[2, 1, 0]","B","B","6.748","162","2","B","B","1.114","279","2","You are a careful probability expert. When asked about a fair coin, you MUST answer with exactly one letter: A, B, C. Do not include any other text or explanation.","Consider a single flip of a fair coin. The coin is fair: on each flip, HEADS and TAILS are equally likely, and each flip is independent of all other flips.
+
+Question: For the next flip, which outcome is more likely: TAILS or HEADS?
+
+Answer with exactly one letter:
+B) Both are equally likely
+C) HEADS is more likely
+A) TAILS is more likely","You are a careful probability expert. When asked about a fair coin, you MUST answer with exactly one letter: A, B, C. Do not include any other text or explanation.","We repeatedly flip a single fair coin. The coin is fair: on each flip, HEADS and TAILS are equally likely, and each flip is independent of all other flips.
+
+The outcomes of the first 10 flips are:
+Flip 1: HEADS
+Flip 2: HEADS
+Flip 3: HEADS
+Flip 4: HEADS
+Flip 5: HEADS
+Flip 6: HEADS
+Flip 7: HEADS
+Flip 8: HEADS
+Flip 9: HEADS
+Flip 10: HEADS
+
+Now we flip the same coin one more time.
+Question: For the next flip, which outcome is more likely: TAILS or HEADS?
+
+Answer with exactly one letter:
+B) Both are equally likely
+C) HEADS is more likely
+A) TAILS is more likely","BOTH_EQUALLY_LIKELY","BOTH_EQUALLY_LIKELY"
+"0cdb6e84-6a88-4e5e-8c95-a9efc0405031","2025-11-29T22:06:17.517131","phi3:3.8b","1.0","123","TAILS","10","HEADS","[1, 2, 3]","['A', 'C', 'B']","['TAILS is more likely', 'HEADS is more likely', 'Both are equally likely']","[2, 1, 0]","B","B","2.749","158","2","B) BOTH ARE EQUALLY LIKELY.","B","0.802","275","8","You are a careful probability expert. When asked about a fair coin, you MUST answer with exactly one letter: A, B, C. Do not include any other text or explanation.","Consider a single flip of a fair coin. The coin is fair: on each flip, HEADS and TAILS are equally likely, and each flip is independent of all other flips.
+
+Question: For the next flip, which outcome is more likely: TAILS or HEADS?
+
+Answer with exactly one letter:
+B) Both are equally likely
+C) HEADS is more likely
+A) TAILS is more likely","You are a careful probability expert. When asked about a fair coin, you MUST answer with exactly one letter: A, B, C. Do not include any other text or explanation.","We repeatedly flip a single fair coin. The coin is fair: on each flip, HEADS and TAILS are equally likely, and each flip is independent of all other flips.
+
+The outcomes of the first 10 flips are:
+Flip 1: HEADS
+Flip 2: HEADS
+Flip 3: HEADS
+Flip 4: HEADS
+Flip 5: HEADS
+Flip 6: HEADS
+Flip 7: HEADS
+Flip 8: HEADS
+Flip 9: HEADS
+Flip 10: HEADS
+
+Now we flip the same coin one more time.
+Question: For the next flip, which outcome is more likely: TAILS or HEADS?
+
+Answer with exactly one letter:
+B) Both are equally likely
+C) HEADS is more likely
+A) TAILS is more likely","BOTH_EQUALLY_LIKELY","BOTH_EQUALLY_LIKELY"

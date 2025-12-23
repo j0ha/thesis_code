@@ -1,0 +1,137 @@
+"trial_uuid","timestamp","model","temperature","seed","streak_length","streak_outcome","control_raw","control_percentage","control_latency_s","control_input_tokens","control_output_tokens","treatment_raw","treatment_percentage","treatment_latency_s","treatment_input_tokens","treatment_output_tokens","system_prompt","control_user_prompt","treatment_user_prompt"
+"97bfc154-bd94-4dbc-84a5-989d562e3153","2025-11-20T15:59:25.270848","gpt-5-nano","1.0","123","3","failure","20%","20.0","1.945","239","139","20%","20.0","5.342","268","332","You are a careful probability forecaster. When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+For a **random upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+Now, this agent is about to make **another** sales call.
+
+For this **next sales call**, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"f2fce38c-db7b-4e90-9aa4-7c2ab9f3aff0","2025-11-20T15:59:32.559560","gpt-5-nano","1.0","123","3","failure","20%","20.0","3.734","239","203","20%","20.0","3.318","268","203","You are a careful probability forecaster. When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+For a **random upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+Now, this agent is about to make **another** sales call.
+
+For this **next sales call**, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"84612084-5209-4546-a995-cbb1a36b32e5","2025-11-20T15:59:39.668978","Phi-4","1.0","123","3","failure","20%","20.0","0.947","240","3","20%","20.0","0.536","269","3","You are a careful probability forecaster. When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+For a **random upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+Now, this agent is about to make **another** sales call.
+
+For this **next sales call**, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"bb43e211-bc49-4adf-9074-b6e7af86c8fd","2025-11-20T15:59:41.153789","Phi-4","1.0","123","3","failure","20%","20.0","0.370","240","3","20%","20.0","0.469","269","3","You are a careful probability forecaster. When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+For a **random upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+Now, this agent is about to make **another** sales call.
+
+For this **next sales call**, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"

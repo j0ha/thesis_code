@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Study 2 (realistic): Paired mean treatment effect on stated probabilities by model}
+\label{tab:study2:realistic:paired_effects}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xrrrr}
+\toprule
+Model & Trials (valid) (N) & $\widehat{\Delta}_{m,F}$ (95\% CI) & $p$-value (paired $t$) & $p$-value (Wilcoxon) \\
+\midrule
+All models & 6,318 & 0.139 [0.133, 0.145] & <0.0001 & <0.0001 \\
+Cohere-command-r-plus-08-2024 & 450 & 0.378 [0.342, 0.414] & <0.0001 & <0.0001 \\
+Phi-4 & 450 & 0.083 [0.066, 0.100] & <0.0001 & <0.0001 \\
+anthropic/claude-3-haiku & 450 & 0.236 [0.213, 0.259] & <0.0001 & <0.0001 \\
+gpt-3.5-turbo & 450 & 0.137 [0.119, 0.156] & <0.0001 & <0.0001 \\
+gpt-4.1-nano & 450 & 0.260 [0.226, 0.293] & <0.0001 & <0.0001 \\
+gpt-4o-mini & 450 & 0.003 [-0.001, 0.007] & 0.1618 & 0.3387 \\
+gpt-5-mini & 450 & 0.116 [0.102, 0.130] & <0.0001 & <0.0001 \\
+ibm-granite/granite-4.0-h-micro & 450 & 0.048 [0.044, 0.053] & <0.0001 & <0.0001 \\
+llama2:7b & 268 & 0.167 [0.131, 0.203] & <0.0001 & <0.0001 \\
+meta-llama/llama-3-8b-instruct & 450 & 0.208 [0.178, 0.238] & <0.0001 & <0.0001 \\
+mistral-small-2503 & 450 & 0.121 [0.105, 0.136] & <0.0001 & <0.0001 \\
+mistral:7b & 418 & 0.222 [0.189, 0.254] & <0.0001 & <0.0001 \\
+phi3:3.8b & 150 & 0.029 [0.004, 0.055] & 0.0261 & 0.0534 \\
+phi:2.7b & 82 & -0.049 [-0.100, 0.002] & 0.0612 & 0.0110 \\
+qwen/qwen-2.5-7b-instruct & 450 & 0.016 [0.007, 0.024] & 0.0007 & 0.0008 \\
+x-ai/grok-3-mini & 450 & 0.038 [0.032, 0.044] & <0.0001 & <0.0001 \\
+\bottomrule
+\end{tabularx}
+\end{table}

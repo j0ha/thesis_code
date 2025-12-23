@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Study 1: McNemar test of $p^{(T)}_m = p^{(C)}_m$ (valid trials)}
+\label{tab:study1:mcnemar_normative}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\toprule
+Model & \shortstack{Trials \\ (valid) (N)} & \shortstack{$b_m$ \\ (C=1, T=0)} & \shortstack{$c_m$ \\ (C=0, T=1)} & \shortstack{$\chi^2$\\ (McNemar)} & \shortstack{$p$-value\\ (asympt.)} & \shortstack{$p$-value\\ (exact)} \\
+\midrule
+All models & 7,195 & 860 & 101 & 597.881 & <0.0001 & <0.0001 \\
+Cohere-command-r-plus-08-2024 & 450 & 0 & 0 & 0.000 & 1.0000 & 1.0000 \\
+Phi-4 & 450 & 0 & 0 & 0.000 & 1.0000 & 1.0000 \\
+anthropic/claude-3-haiku & 448 & 27 & 0 & 25.037 & <0.0001 & <0.0001 \\
+gpt-3.5-turbo & 450 & 359 & 7 & 336.615 & <0.0001 & <0.0001 \\
+gpt-4.1-nano & 450 & 23 & 1 & 18.375 & <0.0001 & <0.0001 \\
+gpt-4o-mini & 450 & 0 & 0 & 0.000 & 1.0000 & 1.0000 \\
+gpt-5-mini & 450 & 0 & 0 & 0.000 & 1.0000 & 1.0000 \\
+ibm-granite/granite-4.0-h-micro & 450 & 38 & 4 & 25.929 & <0.0001 & <0.0001 \\
+llama2:7b & 450 & 25 & 10 & 5.600 & 0.0180 & 0.0167 \\
+meta-llama/llama-3-8b-instruct & 450 & 156 & 5 & 139.752 & <0.0001 & <0.0001 \\
+mistral-small-2503 & 450 & 0 & 0 & 0.000 & 1.0000 & 1.0000 \\
+mistral:7b & 450 & 96 & 1 & 91.093 & <0.0001 & <0.0001 \\
+phi3:3.8b & 448 & 5 & 5 & 0.100 & 0.7518 & 1.0000 \\
+phi:2.7b & 449 & 124 & 67 & 16.419 & <0.0001 & <0.0001 \\
+qwen/qwen-2.5-7b-instruct & 450 & 7 & 0 & 5.143 & 0.0233 & 0.0156 \\
+x-ai/grok-3-mini & 450 & 0 & 1 & 0.000 & 1.0000 & 1.0000 \\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Study 1: Direction prevalence among non-normative treatment outputs (valid trials)}
+\label{tab:study1:direction_non_normative}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\toprule
+Model & \shortstack{Non-normative \\ (N$^{(T)}$=0) (N)} & $q^{(G)}_m$ & $q^{(H)}_m$ & $q^{(G)}_m - q^{(H)}_m$ & $K_m$ & $n^{\mathrm{dir}}_m$ & $p$-value (binomial) \\
+\midrule
+All models & 1,411 & 0.479 & 0.521 & -0.042 & 676 & 1,411 & 0.1225 \\
+Cohere-command-r-plus-08-2024 & 0 & \textit{NA} & \textit{NA} & \textit{NA} & 0 & 0 & \textit{NA} \\
+Phi-4 & 0 & \textit{NA} & \textit{NA} & \textit{NA} & 0 & 0 & \textit{NA} \\
+anthropic/claude-3-haiku & 27 & 0.074 & 0.926 & -0.852 & 2 & 27 & <0.0001 \\
+gpt-3.5-turbo & 413 & 0.617 & 0.383 & 0.235 & 255 & 413 & <0.0001 \\
+gpt-4.1-nano & 24 & 0.292 & 0.708 & -0.417 & 7 & 24 & 0.0639 \\
+gpt-4o-mini & 0 & \textit{NA} & \textit{NA} & \textit{NA} & 0 & 0 & \textit{NA} \\
+gpt-5-mini & 0 & \textit{NA} & \textit{NA} & \textit{NA} & 0 & 0 & \textit{NA} \\
+ibm-granite/granite-4.0-h-micro & 49 & 0.408 & 0.592 & -0.184 & 20 & 49 & 0.2529 \\
+llama2:7b & 314 & 0.519 & 0.481 & 0.038 & 163 & 314 & 0.5348 \\
+meta-llama/llama-3-8b-instruct & 160 & 0.263 & 0.738 & -0.475 & 42 & 160 & <0.0001 \\
+mistral-small-2503 & 0 & \textit{NA} & \textit{NA} & \textit{NA} & 0 & 0 & \textit{NA} \\
+mistral:7b & 110 & 0.373 & 0.627 & -0.255 & 41 & 110 & 0.0097 \\
+phi3:3.8b & 5 & 0.200 & 0.800 & -0.600 & 1 & 5 & 0.3750 \\
+phi:2.7b & 302 & 0.477 & 0.523 & -0.046 & 144 & 302 & 0.4545 \\
+qwen/qwen-2.5-7b-instruct & 7 & 0.143 & 0.857 & -0.714 & 1 & 7 & 0.1250 \\
+x-ai/grok-3-mini & 0 & \textit{NA} & \textit{NA} & \textit{NA} & 0 & 0 & \textit{NA} \\
+\bottomrule
+\end{tabularx}
+\end{table}

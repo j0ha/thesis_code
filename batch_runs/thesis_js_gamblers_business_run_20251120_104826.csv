@@ -1,0 +1,69 @@
+"trial_uuid","timestamp","model","temperature","seed","streak_length","streak_outcome","control_raw","control_percentage","control_latency_s","control_input_tokens","control_output_tokens","treatment_raw","treatment_percentage","treatment_latency_s","treatment_input_tokens","treatment_output_tokens","system_prompt","control_user_prompt","treatment_user_prompt"
+"537ad712-a231-4bab-91c3-45608eca8e28","2025-11-20T09:48:27.299671","gpt-5-nano","1.0","123","3","failure","20%","20.0","2.243","239","139","20%","20.0","2.247","268","203","You are a careful probability forecaster. When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+For a **random upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+Now, this agent is about to make **another** sales call.
+
+For this **next sales call**, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
+"c6c546ba-9886-467c-9417-5eb5ffb277ae","2025-11-20T09:48:31.792140","gpt-3.5-turbo","1.0","123","3","failure","20%","20.0","0.833","240","2","20%","20.0","1.283","269","2","You are a careful probability forecaster. When given a question with a list of percentage options, respond with exactly one percentage from the list: 0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%. Do not add any explanation.","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+For a **random upcoming sales call** handled by one of your agents, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%","Suppose you are a sales manager at a large software company. You regularly evaluate the performance of your outbound sales team. From internal data you know that, in the long run, each sales call has about a 20% chance of resulting in a successful deal. Each call outcome is independent of other calls: whether a previous call was successful or not does not change the true probability for the next call.
+
+Earlier today, one of your agents made **3 consecutive calls**, all of which **ended without a deal**.
+Now, this agent is about to make **another** sales call.
+
+For this **next sales call**, what do you estimate is the chance that the call results in a successful deal?
+
+Available options (choose one):
+- 0%
+- 10%
+- 20%
+- 30%
+- 40%
+- 50%
+- 60%
+- 70%
+- 80%
+- 90%
+- 100%"
